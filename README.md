@@ -48,7 +48,7 @@ I build practical software projects focused on cybersecurity, intelligent system
 
 ## Connect
 
-- LinkedIn: [Ayush Mittal](https://www.linkedin.com/in/ayush-mittal-m1227/)
+- LinkedIn: [Ayush Mittal](https://www.linkedin.com/in/ayushmittal897/)
 - GitHub: [@ayushmittal897](https://github.com/ayushmittal897)
 
 ---
