@@ -9,7 +9,7 @@
 I build practical software projects focused on cybersecurity, intelligent systems, and real-world problem solving.
 
 [![GitHub](https://img.shields.io/badge/GitHub-ayushmittal897-181717?style=flat&logo=github)](https://github.com/ayushmittal897)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/ayush-mittal-m1227/)
+[![LinkedIn](https://www.linkedin.com/in/ayushmittal897/)
 
 </div>
 
