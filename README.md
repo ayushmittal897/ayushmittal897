@@ -30,7 +30,6 @@ I build practical software projects focused on cybersecurity, intelligent system
 | [Hybrid IDS](https://github.com/ayushmittal897/codex-hybrid-ids) | Hybrid intrusion detection combining machine-learning and rule-based analysis for malicious network traffic. | Python, ML, CIC-IDS2017 |
 | [CyberPulse](https://github.com/ayushmittal897/cyberpulse3) | Cybersecurity toolkit for web-security checks and security utilities. | Python, Flask, Flask-SocketIO, JavaScript |
 | [MindCare](https://github.com/ayushmittal897/MINDCARE-AI-BASED-APP) | Multimodal mental-wellness application exploring voice, facial, and text-based signals. | React, TypeScript, Node.js, FastAPI, PostgreSQL |
-| [Smart Metro Coach Crowd Monitoring](https://github.com/ayushmittal897/Smart-Metro-Coach-Crowd-Monitoring-System) | Computer-vision project for monitoring crowd levels in metro coaches. | Python, OpenCV, YOLO, Node.js, MongoDB |
 
 
 ## Skills & Technologies
