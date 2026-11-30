@@ -31,7 +31,7 @@ I build practical software projects focused on cybersecurity, intelligent system
 | [CyberPulse](https://github.com/ayushmittal897/cyberpulse3) | Cybersecurity toolkit for web-security checks and security utilities. | Python, Flask, Flask-SocketIO, JavaScript |
 | [MindCare](https://github.com/ayushmittal897/MINDCARE-AI-BASED-APP) | Multimodal mental-wellness application exploring voice, facial, and text-based signals. | React, TypeScript, Node.js, FastAPI, PostgreSQL |
 | [Smart Metro Coach Crowd Monitoring](https://github.com/ayushmittal897/Smart-Metro-Coach-Crowd-Monitoring-System) | Computer-vision project for monitoring crowd levels in metro coaches. | Python, OpenCV, YOLO, Node.js, MongoDB |
-| [Web Vulnerability Scanner](https://github.com/ayushmittal897/simple-web-vulnerability-scanner) | Learning project for exploring common web-application security checks. | Python, Web Security |
+
 
 ## Skills & Technologies
 
