@@ -1,4 +1,3 @@
-<!-- Profile README for github.com/ayushmittal897 -->
 
 <div align="center">
 
@@ -6,49 +5,72 @@
 
 ### B.Tech CSE (Cybersecurity) | Cybersecurity • AI Security • Python
 
-I build practical software projects focused on cybersecurity, intelligent systems, and real-world problem solving.
+Building practical solutions in cybersecurity, intelligent systems, and software development.
 
-[![GitHub](https://img.shields.io/badge/GitHub-ayushmittal897-181717?style=flat&logo=github)](https://github.com/ayushmittal897)
-https://www.linkedin.com/in/ayushmittal897/
+[![GitHub](https://img.shields.io/badge/GitHub-ayushmittal897-181717?style=for-the-badge&logo=github)](https://github.com/ayushmittal897)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ayushmittal897/)
 
 </div>
 
 ---
 
-## About Me
+## 👨‍💻 About Me
 
 - 🎓 B.Tech Computer Science student specializing in Cybersecurity.
-- 🛡️ Interested in security engineering, intrusion detection, web security, and AI/LLM security.
-- 🐍 Building with Python and exploring full-stack development.
+- 🛡️ Interested in Cybersecurity, Network Security, AI Security, and LLM Security.
+- 🐍 Building projects using Python and exploring modern software technologies.
 - 🏆 **Smart India Hackathon 2025 National Finalist** — Team Hacker (SIH25189).
-- 📄 Published patent: *AI-Based Adaptive Multimodal Fusion of Voice, Facial, and Language Biomarkers for Depression and Anxiety Detection*.
+- 📄 Published Patent: *AI-Based Adaptive Multimodal Fusion of Voice, Facial, and Language Biomarkers for Depression and Anxiety Detection.*
 
-## Featured Projects
+---
 
-| Project | What it does | Tech |
+## 🚀 Featured Projects
+
+| Project | Description | Technologies |
 |---|---|---|
-| [Hybrid IDS](https://github.com/ayushmittal897/codex-hybrid-ids) | Hybrid intrusion detection combining machine-learning and rule-based analysis for malicious network traffic. | Python, ML, CIC-IDS2017 |
-| [CyberPulse](https://github.com/ayushmittal897/cyberpulse3) | Cybersecurity toolkit for web-security checks and security utilities. | Python, Flask, Flask-SocketIO, JavaScript |
-| [MindCare](https://github.com/ayushmittal897/MINDCARE-AI-BASED-APP) | Multimodal mental-wellness application exploring voice, facial, and text-based signals. | React, TypeScript, Node.js, FastAPI, PostgreSQL |
+| [Hybrid IDS](https://github.com/ayushmittal897/codex-hybrid-ids) | Hybrid Intrusion Detection System combining machine learning and rule-based analysis to identify malicious network traffic. | Python, Machine Learning, CIC-IDS2017 |
+| [CyberPulse](https://github.com/ayushmittal897/cyberpulse3) | Cybersecurity toolkit providing security testing utilities and tools for security analysis. | Python, Flask, Flask-SocketIO, JavaScript |
+| [MindCare](https://github.com/ayushmittal897/MINDCARE-AI-BASED-APP) | Multimodal mental wellness application exploring voice, facial, and text-based signals. | React, TypeScript, Node.js, FastAPI, PostgreSQL |
 
+---
 
-## Skills & Technologies
+## 🛠️ Skills & Technologies
 
-**Languages:** Python, C, Java, JavaScript, SQL  
-**Web & Backend:** HTML, CSS, React, Flask, FastAPI, Node.js, Express  
-**Databases:** PostgreSQL, MySQL, MongoDB  
-**Areas of Interest:** Cybersecurity, Network Security, Web Application Security, Intrusion Detection, Machine Learning, AI Security
+**Programming Languages**
 
-## Current Focus
+Python • C • Java • JavaScript • SQL
 
-- Strengthening Python, DSA, and problem-solving fundamentals.
-- Building and documenting practical cybersecurity projects.
-- Learning more about AI/LLM security and secure application development.
+**Web & Backend Development**
 
-## Connect
+HTML • CSS • React • Flask • FastAPI • Node.js • Express
 
-- LinkedIn: [Ayush Mittal](https://www.linkedin.com/in/ayushmittal897/)
-- GitHub: [@ayushmittal897](https://github.com/ayushmittal897)
+**Databases**
+
+PostgreSQL • MySQL • MongoDB
+
+**Cybersecurity & Technical Interests**
+
+- Network Security
+- Intrusion Detection Systems (IDS)
+- Web Application Security
+- Machine Learning
+- AI & LLM Security
+
+---
+
+## 🎯 Current Focus
+
+- Strengthening Python, DSA, and problem-solving skills.
+- Developing practical cybersecurity projects.
+- Exploring AI/LLM security and prompt injection vulnerabilities.
+- Learning secure application development and defensive security techniques.
+
+---
+
+## 🤝 Connect With Me
+
+- **LinkedIn:** [Ayush Mittal](https://www.linkedin.com/in/ayushmittal897/)
+- **GitHub:** [@ayushmittal897](https://github.com/ayushmittal897)
 
 ---
 
